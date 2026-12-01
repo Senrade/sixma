@@ -39,7 +39,7 @@ test("offers progressive image hints after repeated misses", async ({ page }) =>
 
 test("offers causal ordering help after an incorrect sequence", async ({ page }) => {
   await page.addInitScript(() => {
-    window.localStorage.setItem("unesco-mil-game:v2:R001:current-step", "3");
+    window.localStorage.setItem("sixma-mil-game:v2:R001:current-step", "3");
   });
   await page.goto("/en/mission/R001");
 

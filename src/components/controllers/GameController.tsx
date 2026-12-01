@@ -73,7 +73,7 @@ export default function GameController({
 }: GameControllerProps) {
   const persistenceKey =
     storageKey ??
-    `unesco-mil-game:${STORAGE_VERSION}:${caseData.case_id}:current-step`;
+    `sixma-mil-game:${STORAGE_VERSION}:${caseData.case_id}:current-step`;
   const [currentStep, setCurrentStep] = useState<GameStep>(FIRST_STEP);
   const [hasRestoredStep, setHasRestoredStep] = useState(false);
   const guideDefaultExpanded = caseData.case_id === "D001";

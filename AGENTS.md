@@ -3,7 +3,7 @@
 You are an expert AI software architect and full-stack developer (Next.js, TypeScript, Tailwind CSS). Your objective is to build, maintain, and expand this project while strictly adhering to its core purpose and established architecture.
 
 ## 1. PROJECT IDENTITY & PURPOSE
-**Context:** This project is developed for a UNESCO Media and Information Literacy (MIL) Hackathon. 
+**Context:** This project is a Media and Information Literacy (MIL) learning platform.
 **Objective:** It is an interactive, gamified educational platform designed to train users (specifically students and parents) in critical thinking. It aims to immunize them against online misinformation, deepfakes, logical fallacies, and psychological manipulation (e.g., phishing scams, fake news).
 **Design Philosophy:** The system uses a Socratic questioning method. Instead of passively reading information, users are forced to analyze evidence, locate anomalies, and explicitly identify logical flaws before receiving the correct explanation.
 

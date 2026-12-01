@@ -34,7 +34,7 @@ export function DashboardClient({ cases }: { cases: CaseData[] }) {
         try {
           const storedStep = Number(
             window.localStorage.getItem(
-              `unesco-mil-game:v2:${caseData.case_id}:current-step`,
+              `sixma-mil-game:v2:${caseData.case_id}:current-step`,
             ),
           );
           const completedAt =

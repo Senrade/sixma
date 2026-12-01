@@ -1,8 +1,8 @@
 # SIXMA
 
-SIXMA is a statically driven Next.js media and information literacy game for
-the UNESCO Youth Hackathon. It supports locale-prefixed routes and separates
-game mechanics from translated editorial content.
+SIXMA is a statically driven Next.js media and information literacy game. It
+supports locale-prefixed routes and separates game mechanics from translated
+editorial content.
 
 ## Start locally
 

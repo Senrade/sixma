@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Chip } from "@/components/ui/Primitives";
 import { useI18n } from "@/i18n/I18nProvider";
 import type { MessageKey } from "@/i18n/messages/types";
 import { LanguageSwitch } from "./SiteHeader";
@@ -15,13 +14,11 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <p className="font-display text-lg font-black tracking-[0.08em]">SIX<span className="text-accent">MA</span></p>
           <p className="mt-3 max-w-md text-sm text-ink-soft">{t("footer.tagline")}</p>
-          <div className="mt-4 flex flex-wrap gap-2"><Chip tone="amber">{t("footer.prototype")}</Chip><Chip>{t("footer.independent")}</Chip></div>
           <LanguageSwitch className="mt-5" />
         </div>
         <FooterColumn title={t("footer.explore")} links={[["/cases", "nav.cases"], ["/learn", "nav.knowledge"], ["/achievements", "footer.achievements"], ["/redeem", "footer.eventAccess"]]} localizePath={localizePath} />
         <FooterColumn title={t("footer.project")} links={[["/about", "nav.about"], ["/#faq", "footer.faq"], ["/contact", "nav.contact"], ["/privacy", "footer.privacy"], ["/terms", "footer.terms"]]} localizePath={localizePath} />
       </div>
-      <p className="border-t-[3px] border-border px-4 py-4 text-center text-xs text-ink-soft">{t("footer.disclaimer")}</p>
     </footer>
   );
 }
