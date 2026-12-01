@@ -23,7 +23,7 @@ export function MissionExperience({ caseData }: { caseData: CaseData }) {
   const [isExitDialogOpen, setIsExitDialogOpen] = useState(false);
   const [openGuide, setOpenGuide] = useState(false);
 
-  const progressStorageKey = `unesco-mil-game:v2:${caseData.case_id}:current-step`;
+  const progressStorageKey = `sixma-mil-game:v2:${caseData.case_id}:current-step`;
 
   const handleComplete = useCallback(() => {
     try {

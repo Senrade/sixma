@@ -6,7 +6,7 @@ test("dashboard shows progress and achievements without case previews", async ({
   await page.goto("/en/dashboard");
   await page.evaluate(() => {
     window.localStorage.setItem("veritas-case:D001:completed-at", new Date().toISOString());
-    window.localStorage.setItem("unesco-mil-game:v2:R001:current-step", "2");
+    window.localStorage.setItem("sixma-mil-game:v2:R001:current-step", "2");
   });
   await page.reload();
 

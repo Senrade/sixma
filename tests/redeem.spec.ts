@@ -96,7 +96,7 @@ test("does not duplicate Fear Appeal access or its badge", async ({ page }) => {
     .toBe(firstAccess);
 
   await page.evaluate(() => {
-    window.localStorage.setItem("unesco-mil-game:v2:S005:current-step", "3");
+    window.localStorage.setItem("sixma-mil-game:v2:S005:current-step", "3");
   });
   await page.goto("/en/mission/S005");
 
@@ -114,7 +114,7 @@ test("does not duplicate Fear Appeal access or its badge", async ({ page }) => {
   expect(firstBadge).not.toBeNull();
 
   await page.evaluate(() => {
-    window.localStorage.setItem("unesco-mil-game:v2:S005:current-step", "3");
+    window.localStorage.setItem("sixma-mil-game:v2:S005:current-step", "3");
   });
   await page.goto("/en/mission/S005");
   await completeSortingModule(page);

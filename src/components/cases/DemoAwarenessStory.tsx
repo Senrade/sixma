@@ -23,8 +23,6 @@ const STORY_SCENES: readonly StoryScene[] = [
   { signal: "demoStory.signal4", title: "demoStory.title4", body: "demoStory.body4" },
 ];
 
-const DEMO_FEEDBACK_URL = "https://forms.gle/hKSCZC9vNWqYq5Au8";
-
 export function DemoAwarenessStory({ caseData }: { caseData: CaseData }) {
   const { localizePath, t } = useI18n();
   const [activeScene, setActiveScene] = useState(0);
@@ -93,19 +91,6 @@ export function DemoAwarenessStory({ caseData }: { caseData: CaseData }) {
                 </>
               )}
             </p>
-            {isFinalScene && (
-              <p className="mx-auto mt-6 max-w-2xl border-2 border-warn bg-warn/15 px-4 py-3 text-base font-bold leading-7 text-foreground sm:text-lg">
-                {t("demoStory.feedbackPrompt")} {" "}
-                <a
-                  href={DEMO_FEEDBACK_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-black text-warn underline decoration-[3px] underline-offset-4 transition-colors hover:text-accent focus-visible:text-accent"
-                >
-                  {t("demoStory.feedbackLink")}
-                </a>
-              </p>
-            )}
           </div>
         </div>
 
